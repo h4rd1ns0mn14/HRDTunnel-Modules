@@ -1,10 +1,13 @@
 #!name=HRDTunnel Ads Lite
-#!desc=Curated lightweight ad and analytics blocking without MITM
+#!desc=Curated lightweight RU/NL and global ad and analytics blocking without MITM
 
 # Reference lists checked on 2026-07-23:
-# AdGuard DNS Filter, HaGeZi Light, OISD Small, 1Hosts Lite and AdAway.
+# AdGuard DNS Filter, AdGuard Russian and Dutch filters, HaGeZi Light,
+# OISD Small, 1Hosts Lite and AdAway.
 # Only dedicated advertising and measurement hosts are included.
 # https://github.com/AdguardTeam/AdGuardSDNSFilter
+# https://github.com/AdguardTeam/AdguardFilters/tree/master/CyrillicFilters/RussianFilter
+# https://github.com/AdguardTeam/AdguardFilters/tree/master/DutchFilter
 # https://gitlab.com/hagezi/mirror/-/tree/main/dns-blocklists
 # https://github.com/sjhgvr/oisd
 # https://github.com/badmojr/1Hosts
@@ -22,7 +25,7 @@ DOMAIN-SUFFIX,pagead2.googleadservices.com,REJECT
 DOMAIN-SUFFIX,adservice.google.com,REJECT
 DOMAIN-SUFFIX,admob.com,REJECT
 
-# Yandex, VK and CIS advertising
+# Russia and nearby markets
 DOMAIN-SUFFIX,an.yandex.ru,REJECT
 DOMAIN-SUFFIX,adsdk.yandex.ru,REJECT
 DOMAIN-SUFFIX,yandexadexchange.net,REJECT
@@ -35,6 +38,35 @@ DOMAIN-SUFFIX,betweendigital.com,REJECT
 DOMAIN-SUFFIX,marketgid.com,REJECT
 DOMAIN-SUFFIX,relap.io,REJECT
 DOMAIN-SUFFIX,rotaban.ru,REJECT
+DOMAIN-SUFFIX,a.rutube.ru,REJECT
+DOMAIN-SUFFIX,ssp.rutube.ru,REJECT
+DOMAIN-SUFFIX,prod.html5-ads.vk-apps.com,REJECT
+DOMAIN-SUFFIX,relap.mail.ru,REJECT
+DOMAIN-SUFFIX,rcmjs.rambler.ru,REJECT
+DOMAIN-SUFFIX,cdn-rtb.sape.ru,REJECT
+DOMAIN-SUFFIX,rtb.mts.ru,REJECT
+DOMAIN-SUFFIX,kadam.net,REJECT
+DOMAIN-SUFFIX,redtram.com,REJECT
+DOMAIN-SUFFIX,video.begun.ru,REJECT
+DOMAIN-SUFFIX,ads.digitalcaramel.com,REJECT
+DOMAIN-SUFFIX,ads.people-group.net,REJECT
+DOMAIN-SUFFIX,ads.kingads.digital,REJECT
+DOMAIN-SUFFIX,banners.adfox.net,REJECT
+DOMAIN-SUFFIX,otclick-adv.ru,REJECT
+DOMAIN-SUFFIX,rtb.com.ru,REJECT
+DOMAIN-SUFFIX,video.videonow.ru,REJECT
+DOMAIN-SUFFIX,ad.yadro.ru,REJECT
+
+# Netherlands
+DOMAIN-SUFFIX,advertising-cdn.dpgmedia.cloud,REJECT
+DOMAIN-SUFFIX,advertising-module.api.dpgmedia.cloud,REJECT
+DOMAIN-SUFFIX,cdn.optoutadvertising.com,REJECT
+DOMAIN-SUFFIX,proxy.optoutadserving.com,REJECT
+DOMAIN-SUFFIX,adcdn.ster.nl,REJECT
+DOMAIN-SUFFIX,pexi.nl,REJECT
+DOMAIN-SUFFIX,cryptobeneluxbanner.care,REJECT
+DOMAIN-SUFFIX,cryptosplash.care,REJECT
+DOMAIN-SUFFIX,adconfigproxy.azurewebsites.net,REJECT
 
 # Major advertising networks
 DOMAIN-SUFFIX,amazon-adsystem.com,REJECT
@@ -104,3 +136,6 @@ DOMAIN-SUFFIX,moatads.com,REJECT-200
 DOMAIN-SUFFIX,mxpnl.com,REJECT-200
 DOMAIN-SUFFIX,quantcount.com,REJECT-200
 DOMAIN-SUFFIX,spylog.com,REJECT-200
+DOMAIN-SUFFIX,an.webvisor.org,REJECT-200
+DOMAIN-SUFFIX,counter.megaindex.ru,REJECT-200
+DOMAIN-SUFFIX,mg.yadro.ru,REJECT-200
