@@ -1,0 +1,106 @@
+#!name=HRDTunnel Ads Lite
+#!desc=Curated lightweight ad and analytics blocking without MITM
+
+# Reference lists checked on 2026-07-23:
+# AdGuard DNS Filter, HaGeZi Light, OISD Small, 1Hosts Lite and AdAway.
+# Only dedicated advertising and measurement hosts are included.
+# https://github.com/AdguardTeam/AdGuardSDNSFilter
+# https://gitlab.com/hagezi/mirror/-/tree/main/dns-blocklists
+# https://github.com/sjhgvr/oisd
+# https://github.com/badmojr/1Hosts
+# https://github.com/AdAway/adaway.github.io
+
+[Rule]
+# Google advertising
+DOMAIN-SUFFIX,fls.doubleclick.net,REJECT
+DOMAIN-SUFFIX,g.doubleclick.net,REJECT
+DOMAIN-SUFFIX,m.doubleclick.net,REJECT
+DOMAIN-SUFFIX,static.doubleclick.net,REJECT
+DOMAIN-SUFFIX,td.doubleclick.net,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+DOMAIN-SUFFIX,pagead2.googleadservices.com,REJECT
+DOMAIN-SUFFIX,adservice.google.com,REJECT
+DOMAIN-SUFFIX,admob.com,REJECT
+
+# Yandex, VK and CIS advertising
+DOMAIN-SUFFIX,an.yandex.ru,REJECT
+DOMAIN-SUFFIX,adsdk.yandex.ru,REJECT
+DOMAIN-SUFFIX,yandexadexchange.net,REJECT
+DOMAIN-SUFFIX,ads.adfox.ru,REJECT
+DOMAIN-SUFFIX,banners.adfox.ru,REJECT
+DOMAIN-SUFFIX,target.my.com,REJECT
+DOMAIN-SUFFIX,tracker-api.my.com,REJECT
+DOMAIN-SUFFIX,adsniper.ru,REJECT
+DOMAIN-SUFFIX,betweendigital.com,REJECT
+DOMAIN-SUFFIX,marketgid.com,REJECT
+DOMAIN-SUFFIX,relap.io,REJECT
+DOMAIN-SUFFIX,rotaban.ru,REJECT
+
+# Major advertising networks
+DOMAIN-SUFFIX,amazon-adsystem.com,REJECT
+DOMAIN-SUFFIX,adsrvr.org,REJECT
+DOMAIN-SUFFIX,adnxs.com,REJECT
+DOMAIN-SUFFIX,33across.com,REJECT
+DOMAIN-SUFFIX,casalemedia.com,REJECT
+DOMAIN-SUFFIX,criteo.com,REJECT
+DOMAIN-SUFFIX,criteo.net,REJECT
+DOMAIN-SUFFIX,openx.net,REJECT
+DOMAIN-SUFFIX,taboola.com,REJECT
+DOMAIN-SUFFIX,taboolasyndication.com,REJECT
+DOMAIN-SUFFIX,amplify.outbrain.com,REJECT
+DOMAIN-SUFFIX,eventlog.outbrain.com,REJECT
+DOMAIN-SUFFIX,log.outbrain.com,REJECT
+DOMAIN-SUFFIX,odb.outbrain.com,REJECT
+DOMAIN-SUFFIX,sync.outbrain.com,REJECT
+DOMAIN-SUFFIX,widgets.outbrain.com,REJECT
+DOMAIN-SUFFIX,pubmatic.com,REJECT
+DOMAIN-SUFFIX,ads.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,fastlane.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,pixel.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,smarttag.rubiconproject.com,REJECT
+DOMAIN-SUFFIX,sharethrough.com,REJECT
+DOMAIN-SUFFIX,smartadserver.com,REJECT
+DOMAIN-SUFFIX,sonobi.com,REJECT
+DOMAIN-SUFFIX,spotxchange.com,REJECT
+DOMAIN-SUFFIX,teads.tv,REJECT
+DOMAIN-SUFFIX,yieldmo.com,REJECT
+
+# Mobile advertising SDKs
+DOMAIN-SUFFIX,applovin.com,REJECT
+DOMAIN-SUFFIX,applvn.com,REJECT
+DOMAIN-SUFFIX,vungle.com,REJECT
+DOMAIN-SUFFIX,chartboost.com,REJECT
+DOMAIN-SUFFIX,adcolony.com,REJECT
+DOMAIN-SUFFIX,admost.com,REJECT
+DOMAIN-SUFFIX,inner-active.mobi,REJECT
+DOMAIN-SUFFIX,fyber.com,REJECT
+DOMAIN-SUFFIX,ads.inmobi.com,REJECT
+DOMAIN-SUFFIX,config.inmobi.com,REJECT
+DOMAIN-SUFFIX,w.inmobi.com,REJECT
+DOMAIN-SUFFIX,inmobi.net,REJECT
+DOMAIN-SUFFIX,inmobicdn.net,REJECT
+DOMAIN-SUFFIX,loopme.me,REJECT
+DOMAIN-SUFFIX,mobilefuse.com,REJECT
+DOMAIN-SUFFIX,mobfox.com,REJECT
+DOMAIN-SUFFIX,pangle.io,REJECT
+DOMAIN-SUFFIX,pubnative.info,REJECT
+DOMAIN-SUFFIX,rayjump.com,REJECT
+DOMAIN-SUFFIX,smaato.net,REJECT
+DOMAIN-SUFFIX,startappexchange.com,REJECT
+DOMAIN-SUFFIX,startappservice.com,REJECT
+DOMAIN-SUFFIX,supersonicads.com,REJECT
+DOMAIN-SUFFIX,tapjoyads.com,REJECT
+DOMAIN-SUFFIX,unityads.unity3d.com,REJECT
+
+# Analytics and measurement
+DOMAIN-SUFFIX,google-analytics.com,REJECT-200
+DOMAIN-SUFFIX,app-measurement.com,REJECT-200
+DOMAIN-SUFFIX,mc.yandex.ru,REJECT-200
+DOMAIN-SUFFIX,scorecardresearch.com,REJECT-200
+DOMAIN-SUFFIX,quantserve.com,REJECT-200
+DOMAIN-SUFFIX,flurry.com,REJECT-200
+DOMAIN-SUFFIX,localytics.com,REJECT-200
+DOMAIN-SUFFIX,moatads.com,REJECT-200
+DOMAIN-SUFFIX,mxpnl.com,REJECT-200
+DOMAIN-SUFFIX,quantcount.com,REJECT-200
+DOMAIN-SUFFIX,spylog.com,REJECT-200
